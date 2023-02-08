@@ -1,0 +1,1 @@
+This script connects to a MySQL database and runs a query that retrieves the mutex contention information from the performance_schema.events_waits_current table. The results are printed to the console and the script waits for 10 seconds before running the query again. This process can be repeated indefinitely to monitor the mutex contention in real-time.
